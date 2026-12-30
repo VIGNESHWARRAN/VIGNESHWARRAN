@@ -1,0 +1,11 @@
+<svg width="1200" height="100" viewBox="0 0 1200 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 40 C 300 90, 900 -10, 1200 40 L 1200 100 L 0 100 Z" fill="url(#footerGrad)"/>
+  <path d="M0 55 C 350 10, 850 95, 1200 55 L 1200 100 L 0 100 Z" fill="#0F172A" fill-opacity="0.65"/>
+</svg>
